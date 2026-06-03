@@ -1,0 +1,82 @@
+Data Licensing Notice
+=====================
+
+This repository is a companion data archive for the research study titled:
+
+  Multimodal CNN-BiLSTM Framework for Human Emotion and Behavioural State
+  Recognition Using Facial Expressions and EEG Signals
+
+The dataset files distributed here (including fer2013.zip, dreamer.zip, and
+their extracted contents under datasets/) are NOT licensed by the maintainers
+of this repository. All rights in the underlying data remain with the original
+dataset authors, Kaggle uploaders, and any applicable rights holders.
+
+Users must comply with the license terms shown on each dataset's official
+Kaggle repository page. Those terms are authoritative; if they change on
+Kaggle, the Kaggle page governs. This file summarizes the licenses listed on
+Kaggle at the time this notice was prepared and is provided for convenience only.
+
+
+1. FER-2013 (Facial Expression Recognition)
+---------------------------------------------
+
+Official Kaggle repository:
+  https://www.kaggle.com/datasets/msambare/fer2013
+
+License on Kaggle (as listed on the dataset page):
+  Database: Open Database License (ODbL)
+  Contents: Database Contents License (DbCL)
+
+For the full legal text and current terms, refer to the license section on
+the Kaggle page above and to:
+  https://opendatacommons.org/licenses/odbl/
+  https://opendatacommons.org/licenses/dbcl/
+
+Academic reference:
+  I. J. Goodfellow, D. Erhan, P. L. Carrier, A. Courville, M. Mirza, B. Hamner,
+  W. Cukierski, Y. Tang, D. Thaler, D.-H. Lee, Y. Zhou, C. Ramaiah, F. Feng,
+  R. Li, X. Wang, D. Athanasakis, J. Shawe-Taylor, M. Milakov, J. Park,
+  R. Ionescu, M. Popescu, C. Grozea, J. Bergstra, J. Xie, L. Romaszko, B. Xu,
+  Z. Chuang, and Y. Bengio. Challenges in representation learning: A report on
+  three machine learning contests. Neural Networks, 64:59-63, 2015. Special
+  Issue on "Deep Learning of Representations".
+
+
+2. DREAMER (EEG and ECG Emotion Recognition)
+---------------------------------------------
+
+Official Kaggle repository:
+  https://www.kaggle.com/datasets/phhasian0710/dreamer
+
+License on Kaggle (as listed on the dataset page):
+  Unknown — no specific open license is designated on the Kaggle dataset page.
+  Review the license and usage terms on the official Kaggle repository above
+  before downloading, redistributing, or using this data.
+
+The DREAMER database was created by its original authors and is also distributed
+through restricted-access channels (e.g. Zenodo). Use may be subject to
+additional terms imposed by the creators beyond what Kaggle displays. Consult
+the Kaggle page and the original publication for authoritative usage conditions.
+
+Academic reference:
+  S. Katsigiannis, N. Ramzan, "DREAMER: A Database for Emotion Recognition
+  Through EEG and ECG Signals from Wireless Low-cost Off-the-Shelf Devices,"
+  IEEE Journal of Biomedical and Health Informatics, vol. 22, no. 1, pp. 98-107,
+  Jan. 2018. doi: 10.1109/JBHI.2017.2688239
+
+
+Repository Contents (Non-Data)
+--------------------------------
+
+Documentation in this repository (e.g. README.md) is provided for reference in
+connection with the cited research. It does not grant any license to the
+dataset files themselves beyond what applies through the Kaggle repositories
+and original dataset terms described above.
+
+
+Disclaimer
+----------
+
+This notice does not constitute legal advice. You are responsible for reading
+and complying with the current license terms on each official Kaggle repository
+and with any additional restrictions from the original dataset authors.
